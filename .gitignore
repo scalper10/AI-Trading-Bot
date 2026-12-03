@@ -1,0 +1,32 @@
+# Python environments
+.venv/
+.venv*/
+venv/
+env/
+**/.venv/
+**/.venv*/
+**/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Private configuration
+.env
+.env.*
+
+# Logs and temporary files
+logs/
+*.log
+*.wal
+
+# IDE files
+.vscode/
+
+# Local datasets and databases
+*.csv
+*.jsonl
+*.duckdb
+*.duckdb-wal
+*.pkl
